@@ -3,7 +3,7 @@ from pathlib import Path
 from pydantic import ValidationError
 import json
 
-DEFAULT_VERSION = "1.2"
+DEFAULT_VERSION = "1.3"
 _selected_version = None
 
 
@@ -30,7 +30,7 @@ def set_version(version: str = None):
       selected version stays in force.
 
     Args:
-        version: The spec version, such as "1.0", "1.1" or "1.2".
+        version: The spec version: "1.0", "1.1", "1.2" or "1.3".
 
     Raises:
         ValueError: If no models ship for that version.

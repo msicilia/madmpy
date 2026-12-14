@@ -24,10 +24,10 @@ To load the DMP module:
 ```python
 >>> import madmpy
 >>> dmp_module = madmpy.load()
-Loaded madmpy with RDA-DMP specification v1.2
+Loaded madmpy with RDA-DMP specification v1.3
 ```
 
-To use an older version of the RDA-DMP Common Standard — `1.1` and `1.0` both ship:
+To use an older version of the RDA-DMP Common Standard — `1.2`, `1.1` and `1.0` all ship:
 
 ```python
 >>> import madmpy

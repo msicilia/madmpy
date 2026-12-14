@@ -38,11 +38,11 @@ To work with DMPs, load the module after importing `madmpy`:
 ```python
 >>> import madmpy
 >>> dmp_module = madmpy.load()
-Loaded madmpy with RDA-DMP specification v1.2
+Loaded madmpy with RDA-DMP specification v1.3
 ```
 
 !!! note
-    `madmpy` by default uses the latest version of the [RDA-DMP Common Standard](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/releases), currently `1.2`. To use an older version, specify it explicitly using `set_version(VERSION)`.
+    `madmpy` by default uses the latest version of the [RDA-DMP Common Standard](https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard/releases), currently `1.3`. To use an older version, specify it explicitly using `set_version(VERSION)`.
 
     ```python
     >>> import madmpy
@@ -164,6 +164,6 @@ This will generate a JSON-formatted representation that can be stored or used fo
 ```
 
 !!! note
-    Autocompletion in Visual Studio Code (VS Code) may not work correctly because the DMP version is loaded dynamically when initializing the library. To learn about the parameters of each standard component, refer to the [API Reference](dmp1_2.md).
+    Autocompletion in Visual Studio Code (VS Code) may not work correctly because the DMP version is loaded dynamically when initializing the library. To learn about the parameters of each standard component, refer to the [API Reference](dmp1_3.md).
 
 Now you're ready to start working with `madmpy`! 🚀

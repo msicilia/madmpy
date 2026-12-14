@@ -1,6 +1,28 @@
 
 ## Release Notes
 
+### 0.3.0
+
+* **Support for version 1.3 of the RDA-DMP Common Standard, now the default.** `1.2`,
+  `1.1` and `1.0` remain available through `set_version()`.
+* Schema 1.3 only relaxes rules of 1.2, so every plan valid against 1.2 is valid
+  against 1.3. Its three rule changes:
+    * `distribution.data_access` admits `restricted`. `shared` is still accepted, without
+      a warning: the standard deprecates it in favour of `restricted` and will remove it
+      in its next major version.
+    * `host.url` is optional, for hosts that are not online, such as an external hard
+      drive. A `url` that is given must still be a URL.
+    * `host.pid_system` takes any string. `PidSystem` keeps the former list as suggested
+      values and its members are still accepted, but under 1.3 they are stored as plain
+      strings, so `.value` on an item of `pid_system` no longer works. The exported JSON
+      is the same.
+* New suggested values, as in the standard: `ror`, now its recommended funder
+  identifier, in `funding_id_type`, and a `host_id_type` enum with `re3data`, `doi` and
+  `url`. Like the other identifier enums, they suggest rather than restrict.
+* The 1.3 API reference carries the descriptions the standard rewrote: `host_id` against
+  `url`, `backup_type`, `storage_type`, and linking reused data through
+  `related_identifier`.
+
 ### 0.2.0
 
 * **Support for version 1.2 of the RDA-DMP Common Standard, now the default.** `1.1` and
